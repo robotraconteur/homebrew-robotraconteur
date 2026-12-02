@@ -1,8 +1,8 @@
 class Robotraconteur < Formula
   desc "Robot Raconteur: communication framework for robotics"
   homepage "https://robotraconteur.com"
-  url "https://github.com/robotraconteur/robotraconteur/archive/v1.3.0.tar.gz"
-  sha256 "e95dd52820c9aef88ebc23ea7909936347020f595d538fb152843afe454f7375"
+  url "https://github.com/robotraconteur/robotraconteur/archive/v1.3.2.tar.gz"
+  sha256 "6c6cacc42448a2bd471aaa0bcb2811d79a44b4de853144f112de66edde18439d"
   head "https://github.com/robotraconteur/robotraconteur.git"
   depends_on "cmake" => :build
   depends_on "boost"
